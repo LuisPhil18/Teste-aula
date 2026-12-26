@@ -24,27 +24,33 @@ git status
 git commit -m "pasta add"
 git push -u origin main
 
+echo "# Teste-aula" >> README.md
+git init
+git add README.md
+git commit -m "Primeiro Commit"
+git branch -M main
+git remote add origin https://github.com/LuisPhil18/Teste-aula.git
+git push -u origin main
 
-
-outras op‡äes do ADD.
+outras opï¿½ï¿½es do ADD.
 git add nome_do_diretorio/
 git add *.txt
 
-Resumo das op‡äes principais:
-git add .: Adiciona todos os arquivos do diret¢rio atual (modificados e novos).
-git add nome_do_arquivo: Adiciona um arquivo espec¡fico.
-git add -u: Adiciona apenas arquivos j  rastreados que foram modificados.
+Resumo das opï¿½ï¿½es principais:
+git add .: Adiciona todos os arquivos do diretï¿½rio atual (modificados e novos).
+git add nome_do_arquivo: Adiciona um arquivo especï¿½fico.
+git add -u: Adiciona apenas arquivos jï¿½ rastreados que foram modificados.
 git add -A ou git add --all: Adiciona todos os arquivos (novos e modificados).
 git add -p: Adiciona partes de arquivos (modo interativo).
-git add -i: Modo interativo para escolher altera‡äes espec¡ficas.
+git add -i: Modo interativo para escolher alteraï¿½ï¿½es especï¿½ficas.
 
 
 
-Deletar reposit¢rio local
+Deletar repositï¿½rio local
 rm -rf .git
 
 
-Isso excluir  o reposit¢rio Git e todo o hist¢rico associado, mas manter  os arquivos do projeto na pasta.
+Isso excluirï¿½ o repositï¿½rio Git e todo o histï¿½rico associado, mas manterï¿½ os arquivos do projeto na pasta.
 
 
 
@@ -52,14 +58,14 @@ Isso excluir  o reposit¢rio Git e todo o hist¢rico associado, mas manter  os arq
 Comandos git Clone
 
 
-Link de Documenta‡Æo
+Link de Documentaï¿½ï¿½o
 https://git-scm.com/docs/git-clone/pt_BR
 
 
 git clone + URL do repo
 
-Clonar com Autentica‡Æo via HTTPS (Usu rio e Token Pessoal)
-Se estiver usando HTTPS, vocˆ precisar  de um Personal Access Token (PAT) no lugar da senha.
+Clonar com Autenticaï¿½ï¿½o via HTTPS (Usuï¿½rio e Token Pessoal)
+Se estiver usando HTTPS, vocï¿½ precisarï¿½ de um Personal Access Token (PAT) no lugar da senha.
 
 Criar token de acesso
 git clone https://meu-usuario:meu-token@github.com/meu-usuario/meu-repo.git
